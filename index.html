@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Srishti Chatterjee — Analytics Engineer & Data Storyteller. Portfolio for full-time opportunities in analytics and financial systems."
+    />
+    <title>Srishti Chatterjee | Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <div class="scroll-progress" aria-hidden="true"></div>
+
+    <div class="floating-shapes" aria-hidden="true">
+      <span class="shape shape-1"></span>
+      <span class="shape shape-2"></span>
+      <span class="shape shape-3"></span>
+      <span class="shape shape-4"></span>
+      <span class="shape shape-5"></span>
+    </div>
+
+    <header class="site-header">
+      <a href="#recipe" class="logo magnetic" aria-label="Home">
+        <span class="logo-mark">SC</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="#recipe" class="nav-link active">Recipe</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#gallery" class="nav-link">Gallery</a>
+        <a href="#timeline" class="nav-link">Timeline</a>
+      </nav>
+      <a href="#serve" class="btn-serve magnetic">Serve</a>
+      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+      </button>
+    </header>
+
+    <main>
+      <!-- Recipe / Hero -->
+      <section id="recipe" class="section hero">
+        <div class="hero-card-wrapper">
+          <div class="hero-card" tabindex="0" role="button" aria-label="Flip card for chef notes">
+            <div class="hero-card-inner">
+              <div class="hero-card-front">
+                <h1 class="hero-name"></h1>
+                <p class="hero-title"></p>
+                <div class="hero-stats"></div>
+                <p class="flip-hint">
+                  <span class="flip-icon">↻</span> flip for chef notes
+                </p>
+              </div>
+              <div class="hero-card-back">
+                <p class="chef-notes-label">Chef Notes</p>
+                <p class="chef-notes"></p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- About -->
+      <section id="about" class="section about">
+        <div class="section-header">
+          <p class="eyebrow">About Me</p>
+          <h2 class="section-title">Personal Notes</h2>
+        </div>
+        <div class="about-grid"></div>
+
+        <div class="metrics-block">
+          <div class="section-header metrics-header">
+            <p class="eyebrow">Taste Test Metrics</p>
+            <h2 class="section-title">Count-up on load</h2>
+          </div>
+          <div class="metrics-grid"></div>
+        </div>
+      </section>
+
+      <!-- Gallery -->
+      <section id="gallery" class="section gallery">
+        <div class="section-header">
+          <p class="eyebrow">Gallery</p>
+          <h2 class="section-title">Featured Plates</h2>
+        </div>
+        <div class="gallery-grid"></div>
+      </section>
+
+      <!-- Timeline -->
+      <section id="timeline" class="section timeline">
+        <div class="section-header">
+          <p class="eyebrow">Timeline</p>
+          <h2 class="section-title">The Journey So Far</h2>
+        </div>
+        <div class="timeline-list"></div>
+
+        <div class="skills-block">
+          <div class="skills-column">
+            <h3>Technical Skills</h3>
+            <ul class="skill-tags" id="technical-skills"></ul>
+          </div>
+          <div class="skills-column">
+            <h3>Certifications</h3>
+            <ul class="skill-tags" id="certifications"></ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- Serve / Contact -->
+      <section id="serve" class="section serve">
+        <div class="serve-card">
+          <p class="eyebrow">Ready to Serve</p>
+          <h2 class="serve-title">Let's cook something great together.</h2>
+          <p class="serve-text">
+            Open to full-time opportunities in analytics, data engineering, and financial systems.
+          </p>
+          <div class="serve-actions">
+            <a href="#" class="btn-primary magnetic" id="email-link">Get in Touch</a>
+            <a href="#" class="btn-secondary magnetic" id="linkedin-link" target="_blank" rel="noopener noreferrer">
+              LinkedIn
+            </a>
+          </div>
+          <p class="serve-location"></p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>&copy; <span id="year"></span> Srishti Chatterjee · srishti.chatterjee.com</p>
+    </footer>
+
+    <script src="js/content.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>
